@@ -1,0 +1,37 @@
+Welcome to the nginx wiki!
+
+# 設定檔
+*  default.conf
+```
+default.conf
+upstream api {
+    server localhost:5000;
+    server localhost:5001;
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name SERVER_IP;
+    root /home/ryan;
+
+    proxy_set_header Host $http_host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+
+    location / {
+            proxy_pass http://api/;
+    }
+}
+```
+
+* location
+這個 block 非常重要，不過幸好概念還蠻易懂的，它其實就像是 routing 的概念，設定不同的 path 要對應到怎麼樣的設定。上圖的範例 location 後面接的是 /，代表任何路徑都會被這個 block 給接收處理。
+
+（location 後面也是可以吃 regex 的喔，例如：location ~* .(pl|cgi|perl|prl)$ {}）
+
+...
+
+其實 Nginx conf 的設定真的太千變萬化了，絕非一篇文章可以講解完的，因此這邊只列出最最最基本的 block，其他設定讀者可以依照需求再去做查詢囉！
+
+接下來想針對 gzip、https 與 load balancer 這三個例子示範 conf 的撰寫，以簡單的範例加深讀者的印象與理解，也證實 Nginx 的多工與強大。
