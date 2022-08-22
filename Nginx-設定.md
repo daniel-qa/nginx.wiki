@@ -1,0 +1,57 @@
+# Nginx 設定
+
+*設定 Nginx 轉發請求
+
+目前我們的 Nginx 是根據 /etc/nginx/nginx.conf 這個預設設定檔在執行，
+
+比較好的做法是把這個檔案裡的 server 區段註解掉，
+
+然後讓同樣這個檔案裡的 include /etc/nginx/conf.d/*.conf; 引入其他設定。
+
+所以首先，先打開預設的設定檔
+```
+nano /etc/nginx/nginx.conf
+```
+然後把 server 區段用井號（#）註解掉
+
+```
+#    server {
+#        listen       80;
+#        listen       [::]:80;
+#        server_name  _;
+#        root         /usr/share/nginx/html;
+#
+#        # Load configuration files for the default server block.
+#       include /etc/nginx/default.d/*.conf;
+#
+#        error_page 404 /404.html;
+#        location = /404.html {
+#        }
+#
+#        error_page 500 502 503 504 /50x.html;
+#        location = /50x.html {
+#        }
+#    }
+```
+
+接著，在 /etc/nginx/conf.d/ 資料夾底下，新增屬於我們 API 專案的設定檔
+```
+sudo touch /etc/nginx/conf.d/ironman.conf
+```
+再用 vim 打開這個檔案，加入下列設定
+```
+server {
+    listen        80;
+    server_name   example.com *.example.com;
+    location / {
+        proxy_pass         http://127.0.0.1:5000;
+        proxy_http_version 1.1;
+        proxy_set_header   Upgrade $http_upgrade;
+        proxy_set_header   Connection keep-alive;
+        proxy_set_header   Host $host;
+        proxy_cache_bypass $http_upgrade;
+        proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header   X-Forwarded-Proto $scheme;
+    }
+}
+```
