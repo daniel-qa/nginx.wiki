@@ -13,7 +13,7 @@ php-fpm.conf: listen = /tmp/php-fpm.sock
 nginx.conf: fastcgi_pass unix:/tmp/php-fpm.sock;
 ```
 
-其中php-fpm.sock是一个文件,由php-fpm生成,类型是**srw-rw----**.
+其中 **php-fpm.sock** 是一个文件,由php-fpm生成,类型是**srw-rw----**.
 
 UNIX Domain Socket可用于两个没有亲缘关系的进程,是目前广泛使用的IPC机制,比如X Window服务器和GUI程序之间就是通过UNIX Domain Socket通讯的.这种通信方式是发生在系统内核里而不会在网络里传播.
 
