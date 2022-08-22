@@ -24,7 +24,7 @@ server {
     }
 }
 ```
-其中最關鍵的是location ~ \.php$ 中 fastcgi_pass 這個設定
+其中最關鍵的是 **location ~ \.php$ 中 fastcgi_pass** 這個設定
 
 表示把副檔名為.php的腳本 丟給php7.4-fpm來執行
 
