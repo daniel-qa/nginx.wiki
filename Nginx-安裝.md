@@ -4,7 +4,7 @@ https://ithelp.ithome.com.tw/articles/10263854
 
 * 安裝並啟動 Nginx
 ```
-apt install sudo  -y 
+apt install sudo
 sudo apt install nginx
 service nginx start
 ```
