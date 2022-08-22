@@ -23,12 +23,14 @@ UNIX Domain Socket可用于两个没有亲缘关系的进程,是目前广泛使�
 
 如果是TCP Socket,则需要走到IP层,对于非同一台服务器上,TCP Socket走的就更多了.
 
+```
 UNIX Domain Socket:
 Nginx <=> socket <=> PHP-FPM
 TCP Socket(本地回环):
 Nginx <=> socket <=> TCP/IP <=> socket <=> PHP-FPM
 TCP Socket(Nginx和PHP-FPM位于不同服务器):
 Nginx <=> socket <=> TCP/IP <=> 物理层 <=> 路由器 <=> 物理层 <=> TCP/IP <=> socket <=> PHP-FPM
+```
 
 像mysql命令行客户端连接mysqld服务也类似有这两种方式:
 使用Unix Socket连接(默认):
