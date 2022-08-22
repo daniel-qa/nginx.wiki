@@ -1,6 +1,16 @@
 Welcome to the nginx wiki!
 
-# 設定檔
+* Nginx 安裝
+
+* Nginx 基本設定
+
+* Nginx 設定連接 Php
+
+
+
+***
+
+## 設定檔
 *  default.conf
 ```
 default.conf
