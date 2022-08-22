@@ -1,4 +1,5 @@
-Nginx和PHP-FPM的进程间通信有两种方式,一种是TCP,一种是UNIX Domain Socket.
+Nginx和PHP-FPM的进程间通信有两种方式,
+**一种是TCP,一种是UNIX Domain Socket.**
 
 其中TCP是IP加端口,可以跨服务器.而UNIX Domain Socket不经过网络,只能用于Nginx跟PHP-FPM都在同一服务器的场景.用哪种取决于你的PHP-FPM配置:
 方式1:
