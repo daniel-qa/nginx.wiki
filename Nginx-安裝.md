@@ -7,4 +7,4 @@ https://ithelp.ithome.com.tw/articles/10263854
 apt install sudo  -y 
 sudo apt install nginx
 service nginx start
-``
+```
