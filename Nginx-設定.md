@@ -43,6 +43,9 @@ sudo touch /etc/nginx/conf.d/ironman.conf
 server {
     listen        80;
     server_name   example.com *.example.com;
+    root /var/www;
+    index index.php index.html index.htm;
+    
     location / {
         proxy_pass         http://127.0.0.1:5000;
         proxy_http_version 1.1;
