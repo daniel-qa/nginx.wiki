@@ -1,4 +1,4 @@
-# 設定 php
+# Nginx 設定 php
 
 ```
 server {
