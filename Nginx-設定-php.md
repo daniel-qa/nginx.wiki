@@ -16,7 +16,7 @@ server {
  
     location ~ \.php$ {
         include snippets/fastcgi-php.conf;
-        fastcgi_pass unix:/run/php/php7.1-fpm.sock;
+        fastcgi_pass unix:/run/php/php7.4-fpm.sock;
     }
  
     location ~ /\.ht {
@@ -26,7 +26,7 @@ server {
 ```
 其中最關鍵的是location ~ \.php$ 中 fastcgi_pass 這個設定
 
-表示把副檔名為.php的腳本 丟給php7.1-fpm來執行
+表示把副檔名為.php的腳本 丟給php7.4-fpm來執行
 
 這樣就能依據自己使用情境來設定哪些腳本要丟給哪個版本的PHP-fpm
 
