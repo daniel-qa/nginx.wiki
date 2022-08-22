@@ -30,4 +30,22 @@ server {
 
 這樣就能依據自己使用情境來設定哪些腳本要丟給哪個版本的PHP-fpm
 
-以下的範例便是不同domain丟給不同版本的php-fpm (注意default_server只能有一個)：
+***
+# Nginx 預設 default
+* nano /etc/nginx/sites-available/default
+預設會看到如下的設定
+```
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+ 
+    root /var/www/html;
+    index index.html index.htm index.nginx-debian.html;
+ 
+    server_name _;
+ 
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}
+```
