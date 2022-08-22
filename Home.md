@@ -2,7 +2,7 @@ Welcome to the nginx wiki!
 
 * Nginx 安裝
 
-* Nginx 基本設定
+* Nginx 設定
 
 * Nginx 設定連接 Php
 
