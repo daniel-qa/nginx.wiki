@@ -2,7 +2,7 @@ Welcome to the nginx wiki!
 
 * [Nginx 安裝](https://github.com/daniel-qa/nginx/wiki/Nginx-%E5%AE%89%E8%A3%9D)
 
-* [Nginx 設定](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A]
+* [Nginx 設定](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A)
 
 * Nginx 設定連接 Php
 
