@@ -49,3 +49,10 @@ server {
     }
 }
 ```
+
+
+***
+* 可能的定檔位置
+COPY ./laravel.ini /usr/local/etc/php/conf.d
+COPY ./xlaravel.pool.conf /usr/local/etc/php-fpm.d/
+COPY ./php.ini /usr/local/etc/php/
