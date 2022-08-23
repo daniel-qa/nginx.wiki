@@ -2,6 +2,14 @@
 
 * sendfile off
 
+* 直接輸出 log 在銀幕
+```
+    # Add stdout logging
+    error_log /dev/stdout info;
+    access_log /dev/stdout;
+```
+
+
 * **try_files** 
 ```
 try_files
