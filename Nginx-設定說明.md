@@ -53,5 +53,9 @@ nginx 会依次查找 /static/index.php, /static/index.html, /web/$uri 文件,/w
 
 
 ***
-* 參考
+## 參考
+* 設定檔
 https://gist.github.com/ashleydw/afd389b1e763d3c1cf1f
+
+* try_files
+https://rumenz.com/rumenbiji/nginx-try_files.html
