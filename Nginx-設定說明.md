@@ -2,7 +2,7 @@
 
 * sendfile off
 
-* try_files 
+* **try_files** 
 ```
 try_files
 语法: try_files file ... uri 或 try_files file ... = code
