@@ -3,11 +3,11 @@
 * sendfile off
 
 * try_files 
-
+```
 try_files
 语法: try_files file ... uri 或 try_files file ... = code
 默认值: 无
-
+```
 其作用是按顺序检查文件是否存在，返回第一个找到的文件或文件夹(结尾加斜线表示为文件夹)，如果所有的文件或文件夹都找不到，会进行一个内部重定向到最后一个参数。
 
 ## location 設定
