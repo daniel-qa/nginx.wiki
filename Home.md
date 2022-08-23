@@ -4,9 +4,9 @@ Welcome to the nginx wiki!
 
 * [Nginx 設定](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A)
 
+* [Nginx 設定說明](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A%E8%AA%AA%E6%98%8E#nginx-%E8%A8%AD%E5%AE%9A%E8%AA%AA%E6%98%8E)
+
 * Nginx 設定連接 Php
-
-
 
 ***
 
