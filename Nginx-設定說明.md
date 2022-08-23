@@ -31,6 +31,7 @@ nginx 会依次查找 /static/index.php, /static/index.html, /web/$uri 文件,/w
 ```
 	location ~* \.php$ {
         try_files $uri = 404;
+        # try_files $uri /index.php =404;
         fastcgi_split_path_info ^(.+\.php)(/.+)$;        
 	fastcgi_pass unix:/run/php/php7.4-fpm.sock; # may also be: 127.0.0.1:9000;
         fastcgi_index index.php;
