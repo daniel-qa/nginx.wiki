@@ -38,19 +38,27 @@ nginx 会依次查找 /static/index.php, /static/index.html, /web/$uri 文件,/w
         include fastcgi_params;
 	}	
 ```
+***
+## 常見錯誤
 
-
-
-
-
-
-
-
-
-
-
-
-
+### 错误1
+try_files 按顺序检查文件是否存在，返回第一个找到的文件，至少需要两个参数，但最后一个是内部重定向也就是说和rewrite效果一致，前面的值是相对$document_root的文件路径。也就是说参数的意义不同，甚至可以用一个状态码 (404)作为最后一个
+参数。如果不注意会有死循环造成500错误。
+```
+location ~.*\.(gif|jpg|jpeg|png)$ {
+        root /web/www;
+        try_files /static/$uri $uri;
+}
+```
+原意图是访问http://example.com/test.jpg 时先去检查/web/www/static/test.jpg是否存在，不存在就取/web/www/test.jpg
+但由于最后一个参数是一个内部重定向，所以并不会检查/web/www/test.jpg是否存在，只要第一个路径不存在就会重新向然后再进入这个location造成死循环。结果出现500 Internal Server Error
+```
+location ~.*\.(gif|jpg|jpeg|png)$ {
+        root /web/www;
+        try_files /static/$uri $uri 404;
+}
+```
+这样才会先检查/web/www/static/test.jpg是否存在，不存在就取/web/www/test.jpg再不存在则返回404 not found
 
 ***
 ## 參考
@@ -61,3 +69,4 @@ https://gist.github.com/ashleydw/afd389b1e763d3c1cf1f
 * try_files
 
 https://rumenz.com/rumenbiji/nginx-try_files.html
+
