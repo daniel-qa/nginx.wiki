@@ -2,6 +2,7 @@
 
 * sendfile off
 
+## location 設定
 * php 設定
 ```
 	location ~* \.php$ {
