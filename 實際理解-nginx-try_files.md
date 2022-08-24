@@ -1,0 +1,4 @@
+https://insights.rytass.com/%E5%AF%A6%E9%9A%9B%E7%90%86%E8%A7%A3-nginx-try-files-409361637081
+
+# 實際理解 nginx try_files
+
