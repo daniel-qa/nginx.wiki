@@ -45,3 +45,15 @@ nginx 會去尋找 /var/www/youtsite_path/$uri 這個檔案是否存在，
   try_files $uri /$uri =404;
 }
 ```
+
+或是我希望當找不到圖片時，自動跳轉到另一台上傳的服務站，也可以透過下面的方法（假設我的服務跑在 127.0.0.1:3000）：
+```
+location @upload_service {
+  proxy_set_header Host $host;
+  proxy_pass http://127.0.0.1:3000;/
+}
+location /images {
+  root /var/www/yoursite_path/images;
+  try_files $uri /$uri @upload_service;
+}
+```
