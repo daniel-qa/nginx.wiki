@@ -61,3 +61,8 @@ server {
 存檔之後用 sudo nginx -t 指令測試設定檔有沒有問題。沒有問題的話就能用 
 
 sudo nginx -s reload 讓 Nginx 重新載入設定檔
+***
+## Nginx + PHP 設定
+```
+
+```
