@@ -62,7 +62,7 @@ location /images {
 
 所以如果你是 php 的使用者也可以透過設定 fastcgi_param 的方式去完成上面的工作
 
-（如果有使用querystring 的需求也可以帶上 $is_args / $args 等參數）。
+（如果有使用 **querystring** 的需求也可以帶上 $is_args / $args 等參數）。
 
 基本上以 nginx 的精神來說，如果你希望它成為一個 reserve proxy 的角色，
 
