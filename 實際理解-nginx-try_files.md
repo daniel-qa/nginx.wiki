@@ -81,5 +81,3 @@ location /images {
 所以 nginx 會針對只有提供一個路徑時報錯，
 
 這件事沒有任何意義，你應該使用 alias / root 去處理他。
-
-[Some rights reserved](https://creativecommons.org/licenses/by-nc-sa/4.0/)
