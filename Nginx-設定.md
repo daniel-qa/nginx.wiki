@@ -70,8 +70,8 @@ server {
     listen 80 default_server;
     listen [::]:80 default_server ipv6only=on;  
 
-    server_name www.teammodel.org;
-    root /var/www/teammodel;
+    server_name localhost;
+    root /var/www;
     index index.php index.html index.htm;
 
     client_max_body_size 102480M;
@@ -96,7 +96,6 @@ server {
     location ~ /\.ht {
         deny all;
     }
-
     
     error_log /var/log/nginx/teammodel_error.log;
     access_log /var/log/nginx/teammodel_access.log;
