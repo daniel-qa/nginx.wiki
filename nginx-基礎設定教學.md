@@ -23,6 +23,7 @@ sudo nginx -t
 /usr/local/var/log/nginx
 ```
 * 編寫文件
+
 這邊以基本的 HTML 作為教學
 基礎樣貌會以這樣貌為主，通常我會以預設主機的配置去指定的HTML
 default.conf預設的格式會以http、server、location去做巢狀描述：
