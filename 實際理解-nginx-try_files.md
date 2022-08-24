@@ -6,3 +6,5 @@ https://insights.rytass.com/%E5%AF%A6%E9%9A%9B%E7%90%86%E8%A7%A3-nginx-try-files
 ```
 try_files $uri /$uri /index.html;
 ```
+
+透過這行程式我們可以將所有的 HTTP 路由，在目標路徑找不到時，重導向去回應 index.html 的檔案，進而使 SPA 在抓取其路徑進行渲染，並使用 [History API](https://developer.mozilla.org/zh-TW/docs/Web/API/History) 來控制各種頁面的跳轉與資料的傳遞。上述這句大慨就是大部分人對於這個 try_files 指令的認知了。
