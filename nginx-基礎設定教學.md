@@ -38,3 +38,27 @@ http{
     }
 }
 ```
+* 本地測試
+
+快速啟動 [http://localhost:80/](http://localhost/)
+
+> * default.conf
+
+```
+server{
+    listen       80;
+    server_name  localhost;
+    location / {
+        # 實際的檔案位置
+        root   /usr/share/nginx/html;
+        # 預設首頁檔名
+        index  index.html index.htm;
+    }
+    # 網頁發生錯誤轉導頁面 處理
+    error_page  404              /404.html;
+    error_page   500 502 503 504  /50x.html;
+    location = /50x.html {
+        root   /usr/share/nginx/html;
+    }
+}
+```
