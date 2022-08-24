@@ -33,3 +33,15 @@ server {
 nginx 會去尋找 /var/www/youtsite_path/$uri 這個檔案是否存在，
 
 如果找不到時回傳 /var/www/youtsite_path/index.html 這個檔案出去。
+
+
+此外，我們還可以使用第二種用法，指定跳轉到其他的 location 之中。
+
+當我有一個存放圖片的資料夾，並且希望他在找不到時回傳 404 給使用者時，便可以使用：
+
+```
+  location /images {
+  root /var/www/yoursite_path/images;
+  try_files $uri /$uri =404;
+}
+```
