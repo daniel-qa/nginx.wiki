@@ -13,3 +13,12 @@ sudo nginx -t
 # nginx: configuration file /usr/local/etc/nginx/nginx.conf test is successful
 # 表示設定檔路徑為 /usr/local/etc/nginx/nginx.conf
 ```
+* 主要的設定檔
+```
+# Nginx 設定主檔
+/usr/local/etc/nginx/nginx.conf
+# 預設主機的配置
+/usr/local/etc/nginx/conf.d/default.conf
+# log文檔位置
+/usr/local/var/log/nginx
+```
