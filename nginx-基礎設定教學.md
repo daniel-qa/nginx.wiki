@@ -59,9 +59,8 @@ server{
     # 網頁發生錯誤轉導頁面 處理
     error_page  404              /404.html;
     error_page   500 502 503 504  /50x.html;
-    location = /50x.html {
-    # root   /usr/share/nginx/html;
-    root /var/www; 
+    location = /50x.html { 
+        root /var/www; 
     }
 }
 ```
