@@ -64,3 +64,14 @@ server{
     }
 }
 ```
+
+* 如果没有以下4行，laravel将只能访问首页，其他页面都是404
+```
+       try_files $uri $uri/ index.php?$query_string;
+
+       if (!-e $request_filename){
+
+           rewrite ^/(.*) index.php last;
+
+       }
+```
