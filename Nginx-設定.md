@@ -68,13 +68,7 @@ sudo nginx -s reload 讓 Nginx 重新載入設定檔
 server {
 
     listen 80 default_server;
-    listen [::]:80 default_server ipv6only=on;
-
-    # For https
-    # listen 443 ssl default_server;
-    # listen [::]:443 ssl default_server ipv6only=on;
-    # ssl_certificate /etc/nginx/ssl/default.crt;
-    # ssl_certificate_key /etc/nginx/ssl/default.key;
+    listen [::]:80 default_server ipv6only=on;  
 
     server_name www.teammodel.org;
     root /var/www/teammodel;
