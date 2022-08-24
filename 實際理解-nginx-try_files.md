@@ -57,3 +57,29 @@ location /images {
   try_files $uri /$uri @upload_service;
 }
 ```
+
+因為目標只要是 location context 的區塊都可以，
+
+所以如果你是 php 的使用者也可以透過設定 fastcgi_param 的方式去完成上面的工作
+
+（如果有使用querystring 的需求也可以帶上 $is_args / $args 等參數）。
+
+基本上以 nginx 的精神來說，如果你希望它成為一個 reserve proxy 的角色，
+
+那麼就應該在所有的 location 下去使用 try_files 處理「所有」的需求，
+
+包含者各種 4xx 的 Response 都必須要正確的處理。
+
+不過，官方也有寫出，為了避免 debug 的困難，
+
+盡量不要在複雜的 location regex + alias 之中再去使用 try_files，你可能會寫出自己都看不懂的 conditions 
+
+(https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/#using-the-try-files-uri-directive-with-alias)。
+
+最後要提醒的是，try_files 使用上就是去處理路徑的檢查，
+
+所以 nginx 會針對只有提供一個路徑時報錯，
+
+這件事沒有任何意義，你應該使用 alias / root 去處理他。
+
+[Some rights reserved](https://creativecommons.org/licenses/by-nc-sa/4.0/)
