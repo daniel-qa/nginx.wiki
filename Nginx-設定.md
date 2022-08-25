@@ -73,7 +73,7 @@ sudo nginx -s reload 讓 Nginx 重新載入設定檔
 
 这种方式需要再 nginx 配置文件中填写 **php-fpm 的 pid 文件位置**，效率要**比 tcp socket 高**。
 
-tcp socket 的优点是可以跨服务器，当 nginx 和 php-fpm 不在同一台机器上时，只能使用这种方式。
+**tcp socket 的优点是可以跨服务器**，当 nginx 和 php-fpm 不在同一台机器上时，只能使用这种方式。
 
 windows 系统只能使用 tcp socket 的通信方式
 
