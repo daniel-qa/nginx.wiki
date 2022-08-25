@@ -8,7 +8,7 @@ location / {
 再沒有的話，就會導到根目錄下的 index.php
 
 
-
+```
 当用户请求 http://localhost/example 时，这里的 $uri 就是 /example。
  
 try_files 会到硬盘里尝试找这个文件。
@@ -22,7 +22,7 @@ try_files 会到硬盘里尝试找这个文件。
 又找不到，就会 fall back 到 try_files 的最后一个选项 /index.php，发起一个内部 “子请求”，
 
 也就是相当于 nginx 发起一个 HTTP 请求到 http://localhost/index.php。 
-
+```
 
 
 
