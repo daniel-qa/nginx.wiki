@@ -79,7 +79,7 @@ sudo nginx -s reload 讓 Nginx 重新載入設定檔
 
 windows 系统只能使用 tcp socket 的通信方式
 
-* 1 tcp socket：tcp socket 通信方式，
+#### 1. tcp socket：tcp socket 通信方式，
 
  需要在 nginx 配置文件中填写 php-fpm 运行的 ip 地址和端口号。
 ```
@@ -95,7 +95,7 @@ fastcgi_index index.php;
 
 }
 ```
-* 2 unix socket：unix socket 通信方式，
+#### 2. unix socket：unix socket 通信方式，
 
 需要在 nginx 配置文件中填写 php-fpm 运行的 pid 文件地址。
 
