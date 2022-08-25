@@ -4,7 +4,7 @@ location / {
              try_files $uri $uri/ /index.php?$query_string;
 }
 ```
-先找有沒有對應的文件名稱，沒有，則再找有沒有對應的目錄
+先找有沒有對應 "$uri" 的文件名稱，沒有，則再找有沒有對應的目錄 "$uri/"
 
 再沒有的話，就會導到根目錄下的 index.php
 
