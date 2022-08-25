@@ -19,6 +19,29 @@ location / {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
 ```
 nginx 裏邊 try_files的用法
 核心作用：可以替代rewrite
