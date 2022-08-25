@@ -116,5 +116,10 @@ fastcgi_index index.php;
 }
 ```
 
+php-fpm 的运行端口号和 socket 文件的地址都是在 php-fpm.conf 中配置的。
 
+php-fpm.conf 文件在 php 安装文件的 /etc 目录下，
+
+比如你的 php 安装在 /opt/php 目录，则应该是 /opt/php/php-fpm.conf。
+( 也有可能在  /usr/local/etc/php-fpm.d/ )
 
