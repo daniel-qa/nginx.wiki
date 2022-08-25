@@ -1,7 +1,7 @@
 http://nginx.org/en/docs/beginners_guide.html (官方說明)
 # Nginx 設定
 
-*設定 Nginx 轉發請求
+* 設定 Nginx 轉發請求
 
 目前我們的 Nginx 是根據 /etc/nginx/nginx.conf 這個預設設定檔在執行，
 
