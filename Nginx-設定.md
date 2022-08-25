@@ -93,46 +93,26 @@ fastcgi_index index.php;
 
 }
 ```
+* 2. unix socket：unix socket 通信方式，
 
-
-
+需要在 nginx 配置文件中填写 php-fpm 运行的 pid 文件地址。
 
 ```
 
-server {
+//service php-fpm start生成.sock文件
 
-    listen 80 default_server;
-    listen [::]:80 default_server ipv6only=on;  
+location ~ \.php$ {
 
-    server_name localhost;
-    root /var/www;
-    index index.php index.html index.htm;
+include fastcgi_params;
 
-    client_max_body_size 102480M;
-    keepalive_timeout 120;
+fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;;
 
-    location / {
-         try_files $uri $uri/ /index.php$is_args$args;
-    }
+fastcgi_pass unix:/var/run/php5-fpm.sock;
 
-    location ~ \.php$ {
-        try_files $uri /index.php =404;
-        fastcgi_pass php-upstream;
-        fastcgi_index index.php;
-        fastcgi_buffers 16 16k;
-        fastcgi_buffer_size 32k;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        #fixes timeouts
-        fastcgi_read_timeout 600;
-        include fastcgi_params;
-    }
+fastcgi_index index.php;
 
-    location ~ /\.ht {
-        deny all;
-    }
-    
-    error_log /var/log/nginx/teammodel_error.log;
-    access_log /var/log/nginx/teammodel_access.log;
 }
-
 ```
+
+
+
