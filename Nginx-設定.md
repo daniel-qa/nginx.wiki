@@ -64,6 +64,21 @@ server {
 sudo nginx -s reload 讓 Nginx 重新載入設定檔
 ***
 ## Nginx + PHP 設定
+
+### nginx 与 php-fpm 通信的两种方式
+
+在 linux 中，nginx 服务器和 php-fpm 可以通过 **tcp socket 和 unix socket** 两种方式实现。
+
+**unix socket** 是一种终端，可以使同一台操作系统上的两个或多个进程进行数据通信。
+
+这种方式需要再 nginx 配置文件中填写 **php-fpm 的 pid 文件位置**，效率要**比 tcp socket 高**。
+
+tcp socket 的优点是可以跨服务器，当 nginx 和 php-fpm 不在同一台机器上时，只能使用这种方式。
+
+windows 系统只能使用 tcp socket 的通信方式
+
+
+
 ```
 
 server {
