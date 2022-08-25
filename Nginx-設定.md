@@ -124,3 +124,10 @@ php-fpm.conf 文件在 php 安装文件的 /etc 目录下，
 
 ( 也有可能在  /usr/local/etc/ ，但主設定會在 php-fpm.d/ 目錄下)
 
+要打開 unix socket ，要先設定 php-fpm.conf
+```
+
+listen = 127.0.0.1:9000  # 預設
+
+listen = /var/run/php-fpm.sock
+```
