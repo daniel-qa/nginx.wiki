@@ -64,7 +64,9 @@ server {
 sudo nginx -s reload 讓 Nginx 重新載入設定檔
 ***
 ## Nginx + PHP 設定
-
+```
+主要透過 fastcgi_pass 的設定
+```
 ### nginx 与 php-fpm 通信的两种方式
 
 在 linux 中，nginx 服务器和 php-fpm 可以通过 **tcp socket 和 unix socket** 两种方式实现。
