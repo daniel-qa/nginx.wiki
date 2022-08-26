@@ -2,12 +2,12 @@
 * 最簡易的設置
 
 [default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
-***
 
 * 如果要使用 unix socket，則要修改 php 的 www.conf
 
+* [設定 unix socket.md](https://github.com/daniel-qa/PHP/blob/main/config/%E8%A8%AD%E5%AE%9A%20unix%20socket.md)
 
-
+***
 ```
 server {
     listen 80 default_server;
