@@ -1,5 +1,6 @@
 # Nginx 設定 php
 * 最簡易的設置
+
 [default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
 ***
 ```
