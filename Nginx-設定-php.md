@@ -3,6 +3,11 @@
 
 [default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
 ***
+
+* 如果要使用 unix socket，則要修改 php 的 www.conf
+
+
+
 ```
 server {
     listen 80 default_server;
