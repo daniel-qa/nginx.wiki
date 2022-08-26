@@ -1,6 +1,6 @@
 # Nginx 設定 php
 
-[default.conf}(https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
+[default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
 
 ```
 server {
