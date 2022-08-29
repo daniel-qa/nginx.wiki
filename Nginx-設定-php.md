@@ -1,4 +1,7 @@
 # Nginx 設定 php
+
+[Nginx](https://so.csdn.net/so/search?q=Nginx&spm=1001.2101.3001.7020)无法解析动态网页,所以动态请求一般需要php来完成.通过fastcgi, 也就是php-fpm(fastcgi的实现)来实现.
+
 ## 最簡易的設置
 
 [default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
