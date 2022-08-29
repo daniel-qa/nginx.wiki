@@ -60,7 +60,8 @@ server {
          }         
 
 ```
-
+[nginx中fastcgi_params配置参数](https://segmentfault.com/a/1190000009429802)
+主要完成的工作是将 Nginx 中的变量翻译成 PHP 中能够理解的变量。
 
 
 ***
