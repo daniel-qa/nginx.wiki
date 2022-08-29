@@ -7,7 +7,7 @@ http://nginx.org/en/docs/beginners_guide.html (官方說明)
 
 **/usr/local/etc/php-fpm.d**
 
-p.s root 設定完，後面接著設定 index.php
+* root 設定完，後面接著設定 index.php
 ```
  root /var/www/blog/public;
  index index.php index.html index.htm;
