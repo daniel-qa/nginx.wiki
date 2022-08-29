@@ -7,6 +7,14 @@ http://nginx.org/en/docs/beginners_guide.html (官方說明)
 
 **/usr/local/etc/php-fpm.d**
 
+p.s root 設定完，後面接著設定 index.php
+```
+ root /var/www/blog/public;
+ index index.php index.html index.htm;
+```
+
+index index.php index.html index.htm;
+
 * 設定 Nginx 轉發請求
 
 目前我們的 Nginx 是根據 /etc/nginx/nginx.conf 這個預設設定檔在執行，
