@@ -1,7 +1,7 @@
 http://nginx.org/en/docs/beginners_guide.html (官方說明)
 # Nginx 設定
 
-* php 7.4 位置 : **/usr/local/etc/php**
+* php 7.4 位置 :  **/usr/local/etc/php**
 
 * 設定 Nginx 轉發請求
 
