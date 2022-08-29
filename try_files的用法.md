@@ -7,7 +7,7 @@ rewrite / try_files 都是对 $uri（不包含 $query_string） 进行处理，�
 
 ```
  # 但必须得加上 $is_args$query_string，否则 $_GET 就空了
-    try_files $uri $uri/ /index.php$is_args$query_string;
+ try_files $uri $uri/ /index.php$is_args$query_string;
 ```
 
 ## 例子 1
