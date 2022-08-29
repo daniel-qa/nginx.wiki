@@ -1,5 +1,5 @@
 # Nginx 設定 php
-* 最簡易的設置
+## 最簡易的設置
 
 [default.conf](https://github.com/daniel-qa/nginx/blob/main/php_config/defaut.conf)
 
@@ -38,6 +38,30 @@ server {
 表示把副檔名為.php的腳本 丟給php7.4-fpm來執行
 
 這樣就能依據自己使用情境來設定哪些腳本要丟給哪個版本的PHP-fpm
+
+## 設置 php網頁有接參數 ( subpath )
+
+要再設定後面的 $args , fastcgi_para
+```
+...
+        location / {
+                 try_files $uri $uri/ /index.php$is_args$args;
+        }
+        location ~ \.php$ {
+                 try_files $uri /index.php =404;             
+                 fastcgi_pass 127.0.0.1:9000;
+                 fastcgi_index index.php;
+                 fastcgi_buffers 16 16k;
+                 fastcgi_buffer_size 32k;
+                 fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+                 #fixes timeouts
+                 fastcgi_read_timeout 600;
+                 include fastcgi_params;
+         }         
+
+```
+
+
 
 ***
 # Nginx 預設 default
