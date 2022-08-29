@@ -41,7 +41,7 @@ server {
 
 ## 設置 php網頁有接參數 ( subpath )
 
-要再設定後面的 $args , fastcgi_para
+要再設定後面的 $args , fastcgi_param
 ```
 ...
         location / {
