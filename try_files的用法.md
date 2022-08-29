@@ -2,7 +2,9 @@
 
 ```
 rewrite / try_files 指令
-rewrite / try_files 都是对 $uri（不包含 $query_string） 进行处理，但 rewrite 会保持原请求 $query_string，try_files 会丢弃，这也是为什么 try_files 重写时，通常都会加上 $query_string。
+rewrite / try_files 都是对 $uri（不包含 $query_string） 进行处理，
+但 rewrite 会保持原请求 $query_string，try_files 会丢弃，
+这也是为什么 try_files 重写时，通常都会加上 $query_string。
 ```
 
 ```
