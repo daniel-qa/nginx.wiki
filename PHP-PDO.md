@@ -1,7 +1,5 @@
 https://www.runoob.com/php/php-pdo.html
 
-# PHP PDO
-
 PHP 数据对象 （PDO） 扩展为PHP访问数据库定义了一个轻量级的一致接口。
 
 PDO 提供了一个数据访问抽象层，这意味着，不管使用哪种数据库，都可以用相同的函数（方法）来查询和获取数据。
