@@ -17,7 +17,8 @@ $uri/ 事請求目錄的路徑
 (1)、當location匹配到以後，如 www.123.com/example 配置為 try_files $uri = 404
 他只會在發布目錄裏邊找examplt這個文件，（因為你只配置了$uri)
 
-(2)、當你訪問 www.123.com/example 配置為 try_files $uri/ = 404 他會在發布目錄裏邊尋找example 這個目錄，（因為只配置了$uri/ ）
+(2)、當你訪問 www.123.com/example 配置為 try_files $uri/ = 404 他會在發布目錄裏邊尋找example 這個目錄，
+    （因為只配置了$uri/ ）
 
 (3)、當你的配置為 try_files $uri $uri/ = 404 ，訪問 www.123.com/example 的時候 會先在發布目錄裏邊找example這個文件，
      如果沒有的話 就在尋找example這個目錄。
