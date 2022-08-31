@@ -63,7 +63,8 @@ include fastcgi_params;
 }
 
 定義到了 /alidata/txall/123/web。web裏邊有index.php,
-當我訪問 example.123.cn/index 的時候，try_files 會在web下找是否有index文件和目錄（因為配置了 $uri 和 $uri/ ), 
+當我訪問 example.123.cn/index 的時候，
+try_files 會在web下找是否有index文件和目錄（因為配置了 $uri 和 $uri/ ), 
 很顯然web目錄裏邊沒有，所以就把index當成了參數，
 所以原來的 example.123.cn/index 就變成了 
 
