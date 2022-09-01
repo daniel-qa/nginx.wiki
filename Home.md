@@ -8,6 +8,7 @@ Welcome to the nginx wiki!
 
 * [Nginx 設定連接 Php](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A-php)
 
+* [服務權限設定]()
 ***
 
 ## 設定檔
