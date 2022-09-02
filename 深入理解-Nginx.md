@@ -49,5 +49,6 @@ http {
 daemon： 守護進程，脫離終端於背景運行的，避免進程被終端的訊號打斷；在 debug 及研究 Nginx 時設為 off 非常有用
 master_process： 是否以多進程服務
 error_log： 設定日誌，須注意磁碟空間是否能應付所選的 level （預設為 error）
-debug_connection： 實屬事件類配置，參數為 IP 或 CIDR，只有請求來自於批配的地址，才會輸出日誌，在高併發請求下定位特定請求很有幫助
+debug_connection： 實屬事件類配置，參數為 IP 或 CIDR，只有請求來自於批配的地址，
+                   才會輸出日誌，在高併發請求下定位特定請求很有幫助
 ```
