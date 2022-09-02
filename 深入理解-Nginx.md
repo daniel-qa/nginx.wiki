@@ -52,3 +52,17 @@ error_log： 設定日誌，須注意磁碟空間是否能應付所選的 level 
 debug_connection： 實屬事件類配置，參數為 IP 或 CIDR，只有請求來自於批配的地址，
                    才會輸出日誌，在高併發請求下定位特定請求很有幫助
 ```
+
+***
+
+# 為什麼要加 nginx -g "daemon off;"
+```
+這句話是什麼意思？
+
+在常規的虛機上，nginx預設是以守護程式來執行的(daemon on)，在後臺默默提供服務，同時部署多個ngxin服務也不會相互干擾。
+
+在容器環境，one container == one process，容器要能持續執行，必須有且僅有一個前臺程式，所以對nginx程式容器化，需要將nginx轉為前後程式( daemon off)。
+
+我們能順利執行docker run nginx，啟動容器並不退出，是因為[nginx的官方映象Dockerfile](https://github.com/nginxinc/docker-nginx/blob/master/Dockerfile-alpine.template) 已經指定 nginx -g "daemon off;"
+
+```
