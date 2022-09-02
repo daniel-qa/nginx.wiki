@@ -65,3 +65,18 @@ debug_connection： 實屬事件類配置，參數為 IP 或 CIDR，只有請求
 
 我們能順利執行docker run nginx，啟動容器並不退出，是因為[nginx的官方映象Dockerfile](https://github.com/nginxinc/docker-nginx/blob/master/Dockerfile-alpine.template) 已經指定 nginx -g "daemon off;"
 
+# FILE: Dockerfile
+...
+EXPOSE 80
+COPY --from=builder /react-frontend/replace_api_url.sh /
+CMD ["sh", "replace_api_url.sh"]
+下面是replace_api_url.sh的內容
+```
+#!/usr/bin/env sh
+find '/usr/share/nginx/html' -name '*.js' -exec sed -i -e 's,API_BASE_URL,'"$API_BASE_URL"',g' {} \;
+nginx -g "daemon off;"
+```
+
+==> 總之，就是有改寫啟動指令的話(CMD)，最後還是把官預設指令加回去在 shell schipt 中
+
+CMD ["nginx", "-g", "daemon off;"]
