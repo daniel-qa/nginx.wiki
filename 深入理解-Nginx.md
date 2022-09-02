@@ -79,4 +79,6 @@ nginx -g "daemon off;"
 
 ==> 總之，就是有改寫啟動指令的話(CMD)，最後還是把官預設指令加回去在 shell schipt 中
 * nginx 的官方預設啟動指令
+```
 CMD ["nginx", "-g", "daemon off;"]
+```
