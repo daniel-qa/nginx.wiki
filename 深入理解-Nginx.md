@@ -15,3 +15,21 @@ master 進程需要比較大的權限，通常會以 root 使用者啟動
 充分利用 SMP（Symmetric multiprocessing） 多核架構，實現微觀上真正的多核併發處理
 Worker 通常不會進入睡眠狀態：可以同時處理多個請求，不像 Apache 每個進程只能同時處理一個請求，以致進程切換代價大
 ```
+
+## 配置語法
+每個模組都有自己感興趣的配置項，大部分模組都必須在 nginx.conf 中讀取到某個配置後才會啟用，
+例如只有當配置 http {…} 時， ngx_http_module 模組才會啟用，其他依賴的模組也才能正常使用
+```
+### 區塊配置項
+```
+http {
+    ...
+    gzip on;
+    server {
+        ...
+        location /webstatic {
+            gzip off;
+        }
+    }
+}
+```
