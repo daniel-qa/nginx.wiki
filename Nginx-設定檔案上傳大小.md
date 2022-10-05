@@ -3,7 +3,8 @@
 
 ```
 如果 Nginx 伺服器出現了 client intended to send too large body 的錯誤，
-代表使用者（client）送出的請求內容大小（標示於標頭的 Content-Length 欄位）超過 Nginx 伺服器 client_max_body_size 設定的上限值（預設值為 1 MB）。
+代表使用者（client）送出的請求內容大小（標示於標頭的 Content-Length 欄位）超過 Nginx 伺服器 
+client_max_body_size 設定的上限值（預設值為 1 MB）。
 當出現這個錯誤時，Nginx 會回應 413（Request Entity Too Large）的錯誤代碼給使用者的瀏覽器。
 ```
 
