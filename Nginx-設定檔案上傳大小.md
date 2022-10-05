@@ -8,6 +8,19 @@
 client_max_body_size 設定的上限值（預設值為 1 MB）。
 當出現這個錯誤時，Nginx 會回應 413（Request Entity Too Large）的錯誤代碼給使用者的瀏覽器。
 ```
+若要解決這個問題，可以編輯 Nginx 伺服器的設定檔（例如 /etc/nginx/nginx.conf），調整這個設定值：
+
+```
+http {
+    # ...
+
+    # 設定請求內容大小上限值為 10MB
+    client_max_body_size 10m;
+
+    # ...
+}
+```
+
 
 * php 相關設定
 > post_max_size 
