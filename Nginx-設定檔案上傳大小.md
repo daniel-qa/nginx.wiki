@@ -1,6 +1,7 @@
 
 # Nginx 設定檔案上傳大小
 
+* 檔案上傳錯誤 ( Error 413)
 ```
 如果 Nginx 伺服器出現了 client intended to send too large body 的錯誤，
 代表使用者（client）送出的請求內容大小（標示於標頭的 Content-Length 欄位）超過 Nginx 伺服器 
