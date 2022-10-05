@@ -11,6 +11,7 @@ client_max_body_size 設定的上限值（預設值為 1 MB）。
 
 * php 相關設定
 > post_max_size 
+
 > upload_max_filesize 
 ```
 
