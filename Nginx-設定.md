@@ -1,6 +1,8 @@
 http://nginx.org/en/docs/beginners_guide.html (官方說明)
 # Nginx 設定
 
+* nginx下設定上傳檔案大小 [#]()
+
 * php 7.4 位置 :  
 
 **/usr/local/etc/php**
