@@ -20,7 +20,7 @@ http {
     # ...
 }
 ```
-client_max_body_size 這個設定項目可以放在 http、server 或 location 三種區塊中。
+client_max_body_size 這個設定項目可以放在 **http、server 或 location** 三種區塊中。
 
 如果想要讓請求內容大小沒有限制，可以直接將 client_max_body_size 的值設定為 0：
 
