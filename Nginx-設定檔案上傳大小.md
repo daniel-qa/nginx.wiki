@@ -1,5 +1,5 @@
 
-# Nginx 設定檔案上傳大小
+# Nginx 設定檔案上傳大小 [#](http://nginx.org/en/docs/http/ngx_http_core_module.html)
 
 * 檔案上傳錯誤 ( Error 413)
 ```
