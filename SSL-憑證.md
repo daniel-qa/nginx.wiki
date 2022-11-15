@@ -1,6 +1,6 @@
 # SSL 憑證
 
-1. 開啟 web server 的 443 port，用來傳送 https 的 port
+## 1. 開啟 web server 的 443 port，用來傳送 https 的 port
 > nginx 開 443
 
 * 設定檔路徑 /etc/nginx/sites-available
