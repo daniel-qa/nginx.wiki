@@ -39,7 +39,7 @@ example.com.crt
 example.com.key
 ```
 
-> 設定檔路徑 /etc/nginx/sites-available
+* 設定檔路徑 /etc/nginx/sites-available
 
 設定放置目錄
 ```
