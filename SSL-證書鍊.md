@@ -22,3 +22,5 @@ failed (SSL: error:0B080074:x509 certificate routines:X509_check_private_key:key
 ~]# openssl rsa -in /path/to/yourdomain.key -noout -modulus | openssl sha1 
 ```
 如果获取的模数值相等则表示该密钥与证书匹配。不相等则表示不匹配，不匹配时你需要仔细重新操作一遍了。
+
+##　二、证书连接的顺序不正确
