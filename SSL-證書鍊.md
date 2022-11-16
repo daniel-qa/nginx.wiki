@@ -42,3 +42,4 @@ failed (SSL: error:0B080074:x509 certificate routines:X509_check_private_key:key
 ```
 cat www.example.com.crt bundle.crt > www.example.com.chained.crt
 ```
+般情况下根证书是可以省略的，因为默认所有的客户端都嵌入了根证书，所以没有必要在服务器端使cpu在运转一次。
