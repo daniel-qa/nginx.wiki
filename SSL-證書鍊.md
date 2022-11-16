@@ -46,3 +46,14 @@ cat www.example.com.crt bundle.crt > www.example.com.chained.crt
 
 ##　解决办法：
 检查证书链顺序，并修改成正确顺序即可。
+
+```
+ ~]#  openssl s_client -connect www.cnblogs.com:443
+...
+Certificate chain
+ 0 s:/CN=*.cnblogs.com
+   i:/C=US/O=DigiCert Inc/OU=www.digicert.com/CN=Encryption Everywhere DV TLS CA - G1
+ 1 s:/C=US/O=DigiCert Inc/OU=www.digicert.com/CN=Encryption Everywhere DV TLS CA - G1    #中间签署cnblogs.com的机构CA
+   i:/C=US/O=DigiCert Inc/OU=www.digicert.com/CN=DigiCert Global Root CA   #根CA
+---
+```
