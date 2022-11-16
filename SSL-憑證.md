@@ -68,11 +68,12 @@ server {
  为了避免空格出现，可以通过cat root.crt intermediate.crt > ca_****.crt来生成证书。
  调整之后，使用openssl检查证书的私钥和证书是否匹配。方式如下：
 
-检查证书的私钥和证书是否匹配
+* 检查证书的私钥和证书是否匹配
 [root@--]# openssl x509 -noout -modulus -in ssl.crt | openssl md5
 (stdin)= 8216eeaa8e1a346dd1f5dfecaadfec1d
 [root@--]# openssl rsa -noout -modulus -in ssl.key | openssl md5
 (stdin)= 8216eeaa8e1a346dd1f5dfecaadfec1d
+
 两个一致，则nginx可以重启成功。
 
 PS.证书路径
