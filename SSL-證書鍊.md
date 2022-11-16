@@ -39,3 +39,6 @@ failed (SSL: error:0B080074:x509 certificate routines:X509_check_private_key:key
 另一个则是机构被上一层机构(可能中间有好个个中间机构，最后才是根CA)签署的证书，
 这里需要根据上面的顺序合并成一个新的证书文件，这才是可以正常使用的。
 ```
+```
+cat www.example.com.crt bundle.crt > www.example.com.chained.crt
+```
