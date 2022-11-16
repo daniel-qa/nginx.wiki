@@ -57,7 +57,8 @@ server {
 > (SSL: error:0B080074:x509 certificate routines:X509_check_private_key:key values mismatch) 
 * 原因和解决方案
 ```
-一般来讲，我们拿到的官方证书，不是最终的证书，而是一个中间证书intermediate.crt和一个根证书，需要我们把两个证书合成一个最终的证书。
+一般来讲，我们拿到的官方证书，不是最终的证书，
+而是一个中间证书intermediate.crt和一个根证书，需要我们把两个证书合成一个最终的证书。
 
 证书顺序错误
 调整证书顺序，一般是：服务器证书+CV证书的第二段
