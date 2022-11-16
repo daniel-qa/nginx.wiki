@@ -74,8 +74,10 @@ server {
 
 PS.证书路径
 nginx SSL证书路径不支持'.'符号，如果路径中有'.'符号，则https不生效，网站依然显示不安全
-```
+
 错误例子: /etc/nginx/ssl/ssl.co.vn/t.key
+
+```
 
 
 
