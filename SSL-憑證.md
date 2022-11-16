@@ -52,6 +52,7 @@ server {
 使用 https:// 協定進入你的首頁吧！
 
 ## 憑證報錯
+* 私钥与证书不匹配
 
 > (SSL: error:0B080074:x509 certificate routines:X509_check_private_key:key values mismatch) 
 * 原因和解决方案
