@@ -60,12 +60,13 @@ server {
 一般来讲，我们拿到的官方证书，不是最终的证书，
 而是一个中间证书intermediate.crt和一个根证书，需要我们把两个证书合成一个最终的证书。
 
-证书顺序错误
-调整证书顺序，一般是：服务器证书+CV证书的第二段
-证书内容合并时末尾有空格
-删除空格
-为了避免空格出现，可以通过cat root.crt intermediate.crt > ca_****.crt来生成证书。
-调整之后，使用openssl检查证书的私钥和证书是否匹配。方式如下：
+1.证书顺序错误
+ 调整证书顺序，一般是：服务器证书+CV证书的第二段
+ 证书内容合并时末尾有空格
+
+2.删除空格
+ 为了避免空格出现，可以通过cat root.crt intermediate.crt > ca_****.crt来生成证书。
+ 调整之后，使用openssl检查证书的私钥和证书是否匹配。方式如下：
 
 检查证书的私钥和证书是否匹配
 [root@--]# openssl x509 -noout -modulus -in ssl.crt | openssl md5
