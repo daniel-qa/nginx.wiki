@@ -1,4 +1,6 @@
+* server_names
 
+http://nginx.org/en/docs/http/server_names.html
 
 * 显示的定义一个 default server
 ```
