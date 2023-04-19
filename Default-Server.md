@@ -15,7 +15,6 @@ server{
         return 301 http://$host$request_uri;
 
 }
-
 ```
 
 * 显示的定义一个 default server
