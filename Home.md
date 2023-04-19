@@ -1,7 +1,7 @@
 Welcome to the nginx wiki!
 
 * [Nginx 安裝](https://github.com/daniel-qa/nginx/wiki/Nginx-%E5%AE%89%E8%A3%9D)
-* [基礎觀念]()
+* [基礎觀念](https://github.com/daniel-qa/nginx/wiki/%E5%9F%BA%E7%A4%8E%E8%A7%80%E5%BF%B5)
 
 * [Nginx 設定](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A)
   > * [Default Server](https://github.com/daniel-qa/nginx/wiki/Default-Server)
