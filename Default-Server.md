@@ -1,3 +1,6 @@
+
+
+* 显示的定义一个 default server
 ```
 http {
     server {
