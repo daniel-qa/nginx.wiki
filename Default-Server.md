@@ -4,7 +4,6 @@ http://nginx.org/en/docs/http/server_names.html
 
 * 導向 http
 ```
-
 server{
         listen 443;
         server_name localhost;
