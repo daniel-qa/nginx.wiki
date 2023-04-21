@@ -1,7 +1,7 @@
 http://nginx.org/en/docs/beginners_guide.html (官方說明)
 # Nginx 設定
 
-* [監聽 443 及 https]()
+* [監聽 443 及 https](https://github.com/daniel-qa/nginx/wiki/%E7%9B%A3%E8%81%BD-443-%E5%8F%8A-https)
 
 * [nginx下設定上傳檔案大小](https://github.com/daniel-qa/nginx/wiki/Nginx-%E8%A8%AD%E5%AE%9A%E6%AA%94%E6%A1%88%E4%B8%8A%E5%82%B3%E5%A4%A7%E5%B0%8F)
 * [nginx 參數]()
