@@ -36,6 +36,11 @@ server {
 }
 ```
 
+```
+ # 導向至 HTTPS
+  rewrite ^(.*) https://$host$1 permanent;
+```
+
 * 自簽憑證
 
 ```
