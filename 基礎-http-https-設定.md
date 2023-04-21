@@ -14,6 +14,7 @@ server {
 ```
 
 * Root Directory and Index Files
+
 https://docs.nginx.com/nginx/admin-guide/web-server/serving-static-content/
 ```
 server {
