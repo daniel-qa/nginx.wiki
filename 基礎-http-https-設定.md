@@ -3,12 +3,10 @@
 
 ```
 server {
-
     listen 80;
     server_name _;
 
     root /var/www;
-
     index index.php index.html index.htm;
 
     location / {
