@@ -54,9 +54,7 @@ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 
 此命令将在 365 天内使用您的私钥（server.key）签署您的 CSR（server.csr），并将结果保存到 server.crt 文件中。
 
-
 ```
-
 
 * Root Directory and Index Files
 
