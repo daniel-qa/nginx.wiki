@@ -27,8 +27,8 @@ server {
     root /var/www;
     index index.php index.html index.htm;
 
-    ssl_certificate /path/to/ssl/certificate;
-    ssl_certificate_key /path/to/ssl/certificate/key;
+    ssl_certificate /etc/nginx/sites-available/certificate;
+    ssl_certificate_key /etc/nginx/sites-available/certificate/key;
 
     location / {
     }
