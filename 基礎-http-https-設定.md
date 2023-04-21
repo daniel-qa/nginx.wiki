@@ -18,7 +18,6 @@ server {
     }
 }
 
-
 ```
 ```
 server {
@@ -34,8 +33,15 @@ server {
     location / {
     }
 }
+```
+
+* 自簽憑證
 
 ```
+
+
+```
+
 
 * Root Directory and Index Files
 
