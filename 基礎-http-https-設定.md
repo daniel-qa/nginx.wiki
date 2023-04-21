@@ -100,3 +100,17 @@ none    - 最普通的寫法。
 (在nginx內，$host_name沒有帶Port號，$server_name有帶Port號)
 
 ```
+
+* 內部重新導向
+```
+所謂 "內部重新導向" 就是原本在某一個 location 內處理，因為設定的語法會跑到其它 location 或再一次進到相同的 location 進行處理。
+
+
+會發生內部重新導向的狀況主要是有底下幾個語法 :
+(執行的優先順序也會照這個順序進行)
+
+rewrite
+try_file
+index
+error_page
+```
