@@ -29,6 +29,7 @@ server {
 
     ssl_certificate /etc/nginx/sites-available/server.crt;
     ssl_certificate_key /etc/nginx/sites-available/server.key;
+    ssl_protocols TLSv1.2 TLSv1.3;
 
     location / {
     }
