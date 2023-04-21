@@ -1,5 +1,4 @@
-基礎 http https 設定
-
+* 基礎 http https 設定
 
 ```
 server {
@@ -23,15 +22,16 @@ server {
 ```
 ```
 server {
-    listen 443 ssl;
-    server_name localhost;
+    listen 443;
+    server_name _;
 
-    #ssl_certificate /path/to/ssl/certificate;
-    #ssl_certificate_key /path/to/ssl/certificate/key;
+    root /var/www;
+    index index.php index.html index.htm;
+
+    ssl_certificate /path/to/ssl/certificate;
+    ssl_certificate_key /path/to/ssl/certificate/key;
 
     location / {
-        root /var/www;
-        index index.html;
     }
 }
 
