@@ -74,4 +74,28 @@ listen 無指定或使用0.0.0.0
     如 :
     listen 80 default_server;
     server_name _;
+
+
+Location
+location的選擇比較複雜，如果再加上內部重新導向的功能，選擇上更加複雜。
+這邊先說明單純的 location 選擇機制。
+之所以使用機制這個說法，是因為在選擇的過程中並不像 server 這樣順序往下看。
+下面的步驟中，出現 則使用 這個文字，代表Nginx不會再去看其它的 location ，而是選擇這個 location。
+首先要介紹這邊會用到的 location種類 :
+none - location後面沒有任何特殊符號，如 location /var/www {...}
+= - location後面帶 = 符號，如 location = /var/www {...}
+^~ - location後面帶 ^~ 符號，如 location ^~ /var/www {...}
+~或~* - location後面帶 ~或~* 符號，如 location ~ /var/www {...}
+
+
+稍為說明一下這些的功能:
+none    - 最普通的寫法。
+=     - 精確匹配，Client送進來的 URI必須完全一樣。
+^~    - 排除正規表示法的匹配，功能等同 none ，可是使用的優先權高於正規表示法
+~    - 正規表示法，區分大小寫
+~*    - 正規表示法，不區分大小寫
+
+(URI，以 "http://abc.com/image/logo.png" 這個為例，http:// 是 protocol，abc.com 是host_name或server name，/image/logo.png 這個就是 URI)
+(在nginx內，$host_name沒有帶Port號，$server_name有帶Port號)
+
 ```
