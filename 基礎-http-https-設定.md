@@ -117,8 +117,8 @@ error_page
 ```
 
 
+* try_file
 ```
-try_file
 try_file可以讓Nginx進行一系列的檔案或資料夾的查找，並可在最後放置一個URI讓Nginx進行內部重新導向。
 如 : try_file $uri $uri/ /default/error.html;
 
@@ -155,9 +155,10 @@ location / {
 location /default {
     index index.html;
 }
+```
 
-
-index
+* index
+```
 一般 index 是用做當請求的最後一個文字是 "/" 符號時，進行一系列檔案的查找。
 如 "/example/default/" 或 最基本的 "/"。
 
@@ -182,8 +183,9 @@ location /default {
 "/var/www/html/example/default/index.html" 這個檔案
 "/var/www/html/default/index.htm" 這個檔案
 
-
-error_page
+```
+* error_page
+```
 這個功能是定義當出現錯誤代碼時，要導到那個頁面。
 
 !!注意 : 404 錯誤回傳的網頁大小不能大於512K。
