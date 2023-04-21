@@ -3,14 +3,25 @@
 
 ```
 server {
+
     listen 80;
-    server_name localhost;
+    server_name _;
+
+    root /var/www;
+
+    index index.php index.html index.htm;
 
     location / {
-        root /var/www;
-        index index.html;
+    }
+
+    location ~ \.php$ {
+        fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
+        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+        include fastcgi_params;
     }
 }
+
+
 ```
 ```
 server {
