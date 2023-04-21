@@ -31,6 +31,11 @@ server {
 
 
 ***
+
+Nginx server 和 location 優先順序
+
+http://bigpxuan.blogspot.com/2018/07/nginx-server-location.html
+
 自動補齊
 ```
 listen IP:PORT;
