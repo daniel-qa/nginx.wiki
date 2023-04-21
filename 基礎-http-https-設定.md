@@ -13,6 +13,26 @@ server {
 }
 ```
 
+* Root Directory and Index Files
+https://docs.nginx.com/nginx/admin-guide/web-server/serving-static-content/
+```
+server {
+    root /www/data;
+
+    location / {
+    }
+
+    location /images/ {
+    }
+
+    location ~ \.(mp3|mp4) {
+        root /www/media;
+    }
+}
+
+```
+
+
 ```
 server {
     listen 443 ssl;
