@@ -115,3 +115,97 @@ try_file
 index
 error_page
 ```
+
+
+```
+try_file
+try_file可以讓Nginx進行一系列的檔案或資料夾的查找，並可在最後放置一個URI讓Nginx進行內部重新導向。
+如 : try_file $uri $uri/ /default/error.html;
+
+
+舉個例子
+有一個請求是 /example/default
+且設定檔如下
+
+root /var/www/html;
+location / {
+    try_file $uri $uri/ /default/error.html;
+}
+
+location /default {
+    index index.html;
+}
+
+請求會先進到 "location /" 裡面，並且依序尋找 :
+"/var/www/html/example/default" 這個檔案
+"/var/www/html/example/default/" 這個資料夾
+當上面兩個都找不到時，重新導向到 /default/error.html
+
+
+!!注意 : 當try_file和rewrite寫在同一個location時，會優先執行rewrite。
+
+如以下設定，Nginx還是會先進行rewrite處理。
+
+root /var/www/html;
+location / {
+    try_file $uri $uri/ /default/error.html;
+    rewrite ^/example/(.*)$ /$1 last;
+}
+
+location /default {
+    index index.html;
+}
+
+
+index
+一般 index 是用做當請求的最後一個文字是 "/" 符號時，進行一系列檔案的查找。
+如 "/example/default/" 或 最基本的 "/"。
+
+index 也可以包含URI在裡面，如 index index.html /default/index.html，當找不到index.html，就會被內部重新導向到/default。
+
+
+舉個例子
+有一個請求是 /example/default/
+且設定檔如下
+
+root /var/www/html;
+index index.html /default/index.htm;
+location / {
+    access_log /var/log/nginx/access.log;
+}
+
+location /default {
+    access_log /var/log/default.log;
+}
+
+請求會先進到 "location /" 裡面，並且依序尋找 :
+"/var/www/html/example/default/index.html" 這個檔案
+"/var/www/html/default/index.htm" 這個檔案
+
+
+error_page
+這個功能是定義當出現錯誤代碼時，要導到那個頁面。
+
+!!注意 : 404 錯誤回傳的網頁大小不能大於512K。
+
+
+舉個例子
+有一個請求是 /example/default
+且設定檔如下
+
+root /var/www/html;
+index index.html /default/index.htm;
+location / {
+    error_page 404 /fail/page.html;
+}
+
+location /fail {
+    access_log /var/log/404.log;
+}
+
+請求會先進到 "location /" 裡面，並且尋找 :
+"/var/www/html/example/default" 這個檔案
+
+當找不到時，Nginx會產生404錯誤碼，這時會觸發 error_page 404。
+被重新導向到 "/fail/page.html"。
+```
