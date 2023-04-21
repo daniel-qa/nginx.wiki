@@ -12,6 +12,21 @@ server {
     }
 }
 ```
+```
+server {
+    listen 443 ssl;
+    server_name localhost;
+
+    #ssl_certificate /path/to/ssl/certificate;
+    #ssl_certificate_key /path/to/ssl/certificate/key;
+
+    location / {
+        root /var/www;
+        index index.html;
+    }
+}
+
+```
 
 * Root Directory and Index Files
 
@@ -32,24 +47,6 @@ server {
 }
 
 ```
-
-
-```
-server {
-    listen 443 ssl;
-    server_name localhost;
-
-    #ssl_certificate /path/to/ssl/certificate;
-    #ssl_certificate_key /path/to/ssl/certificate/key;
-
-    location / {
-        root /var/www;
-        index index.html;
-    }
-}
-
-```
-
 
 ***
 
