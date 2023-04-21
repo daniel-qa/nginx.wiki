@@ -38,6 +38,21 @@ server {
 * 自簽憑證
 
 ```
+# 生成私钥：运行以下命令生成一个私钥：
+
+openssl genrsa -out server.key 2048
+
+这将生成一个名为 server.key 的私钥文件，长度为 2048 位。
+
+# 生成证书签名请求（CSR）：运行以下命令生成一个 CSR：
+
+openssl req -new -key server.key -out server.csr
+
+# 生成自签名证书：运行以下命令生成一个自签名证书：
+
+openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+
+此命令将在 365 天内使用您的私钥（server.key）签署您的 CSR（server.csr），并将结果保存到 server.crt 文件中。
 
 
 ```
