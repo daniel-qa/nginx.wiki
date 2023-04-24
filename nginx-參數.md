@@ -29,3 +29,21 @@ X-Frame-Options: deny
 # nginx 
 add_header X-Frame-Options SAMEORIGIN;
 ```
+
+* 暫時關閉 log
+
+favicon.ico 文件是浏览器收藏网址时显示的图标，当第一次访问页面时，浏览器会自动发起请求获取页面的favicon.ico文件。当/favicon.ico文件不存在时，服务器会记录404日志。
+
+当一个站点没有设置favicon.ico时，access.log会记录了大量favicon.ico 404信息。
+
+这样有两个缺点：
+1.使access.log文件变大，记录很多没有用的数据。
+2.因为大部分是favicon.ico 404信息，当要查看信息时，会影响搜寻效率。
+
+解决方法如下：
+
+```
+    location = /favicon.ico { access_log off; log_not_found off; }
+```
+
+
