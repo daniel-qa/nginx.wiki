@@ -52,4 +52,4 @@ location = /favicon.ico 表示当访问/favicon.ico时，
 log_not_found off 关闭日志
 access_log off 不记录在access.log
 ```
-log_not_found off改成error_log off效果也一样，不同的是写成error_log off是将错误日志输出到off文件，而log_not_found则是关闭日志。
+log_not_found off 改成 error_log off 效果也一样，不同的是写成error_log off是将错误日志输出到off文件，而 log_not_found则是关闭日志。
