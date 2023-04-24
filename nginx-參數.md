@@ -4,6 +4,10 @@
 
 
 
+* 前言
+像這類 X 開頭的 HTTP header 一開始都是要用來實驗看看是不是真的能增加安全性，後來因為逐漸普及也不能再隨便亂改，便決定維持這個名字。所以千萬不要看到他是 X 開頭就覺得他不是標準的 header 哦，他們沒改名只是為了向已經寫好的網站相容而已～
+
+
 * **X-Content-Type-Options** [#](https://ithelp.ithome.com.tw/articles/10273029)
 ```
 add_header X-Content-Type-Options "nosniff";
