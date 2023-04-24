@@ -20,7 +20,8 @@ add_header X-Content-Type-Options "nosniff";
 X-Frame-Options: deny 這個 header，意思是告訴瀏覽器說我這個網站不想被嵌入（為了安全起來大部分的銀行都會加這個 header）
 ```
 X-Frame-Options: deny
-
+```
+```
 # nginx 
 add_header X-Frame-Options SAMEORIGIN;
 ```
