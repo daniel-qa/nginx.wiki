@@ -18,9 +18,10 @@ add_header X-Content-Type-Options "nosniff";
 
 * **X-Frame-Options**
 
-平常在寫網頁時，若是想把其他網頁的內容拿過來用，可以用 <iframe src="https://website.com"> 把他嵌入進來；反之，若是別人想把我做的網站嵌入到他的網站裡面也是可以的
+平常在寫網頁時，若是想把其他網頁的內容拿過來用，可以用 **<iframe src="https://website.com">** 把他嵌入進來；反之，若是別人想把我做的網站嵌入到他的網站裡面也是可以的. 
 
 X-Frame-Options: deny 這個 header，意思是告訴瀏覽器說我這個網站不想被嵌入（為了安全起來大部分的銀行都會加這個 header）
+
 ```
 X-Frame-Options: deny
 ```
