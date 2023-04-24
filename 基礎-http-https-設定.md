@@ -1,6 +1,6 @@
 * Http 和 Https 的設定範例
 
-   [default]() 
+   [default](https://github.com/daniel-qa/nginx/blob/main/http%20and%20https%20default/default) 
 
 * 基礎 http https 設定
 
