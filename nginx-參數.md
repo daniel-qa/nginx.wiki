@@ -4,7 +4,7 @@
 
 
 
-* X-Content-Type-Options [#](https://ithelp.ithome.com.tw/articles/10273029)
+* **X-Content-Type-Options** [#](https://ithelp.ithome.com.tw/articles/10273029)
 ```
 add_header X-Content-Type-Options "nosniff";
 ```
