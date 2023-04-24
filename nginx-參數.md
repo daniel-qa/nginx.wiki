@@ -46,4 +46,8 @@ favicon.ico 文件是浏览器收藏网址时显示的图标，当第一次访�
     location = /favicon.ico { access_log off; log_not_found off; }
 ```
 
+以上配置说明：
 
+location = /favicon.ico 表示当访问/favicon.ico时，
+log_not_found off 关闭日志
+access_log off 不记录在access.log
