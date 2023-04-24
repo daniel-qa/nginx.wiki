@@ -22,8 +22,6 @@ server {
     }
 }
 
-```
-```
 server {
     listen 443;
     server_name _;
