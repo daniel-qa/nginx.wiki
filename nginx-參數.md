@@ -17,6 +17,9 @@ add_header X-Content-Type-Options "nosniff";
 為了防止瀏覽器在那邊亂猜檔案的 Content-Type 是什麼（而且麻煩的是每個瀏覽器猜的方式還不太一樣），我們要在 headers 裡面加上 X-Content-Type-Options: nosniff 告訴瀏覽器直接用 header 裡面提供的 Content-Type 就好，不要在那邊瞎猜，如此一來就不會再有純文字、圖片被判斷成腳本這種事
 
 * **X-Frame-Options**
+
+平常在寫網頁時，若是想把其他網頁的內容拿過來用，可以用 <iframe src="https://website.com"> 把他嵌入進來；反之，若是別人想把我做的網站嵌入到他的網站裡面也是可以的
+
 X-Frame-Options: deny 這個 header，意思是告訴瀏覽器說我這個網站不想被嵌入（為了安全起來大部分的銀行都會加這個 header）
 ```
 X-Frame-Options: deny
