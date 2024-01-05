@@ -1,7 +1,7 @@
 
 * [基礎 http https 設定](https://github.com/daniel-qa/nginx/wiki/%E5%9F%BA%E7%A4%8E-http-https-%E8%A8%AD%E5%AE%9A)
 
-* [alias設定]()
+* [alias設定](https://github.com/daniel-qa/nginx/wiki/alias%E8%A8%AD%E5%AE%9A)
 
 * [Nginx 安裝](https://github.com/daniel-qa/nginx/wiki/Nginx-%E5%AE%89%E8%A3%9D)
 * [基礎觀念](https://github.com/daniel-qa/nginx/wiki/%E5%9F%BA%E7%A4%8E%E8%A7%80%E5%BF%B5)
