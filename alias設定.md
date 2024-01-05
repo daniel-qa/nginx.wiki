@@ -1,10 +1,10 @@
 # alias設定
 
-* location 是實體資料夾目錄
+* **location** : 是實體資料夾目錄
 
-* alias 是網址
+* **alias** : 是網址
 
-* try_files 中，/開頭的，是實體資料夾目錄，$uri是網址
+* **try_files** : "/" 開頭的，是實體資料夾目錄，"$uri" 是網址
 
 ### ex
 ```
