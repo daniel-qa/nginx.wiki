@@ -15,12 +15,24 @@ location / {
 }
 
 /index.php 將會對應到 /var/www/app/public/index.php 的實體位置
-
 ```
 
 
 
 > 當使用者訪問 /app/js 時，伺服器會從 /var/www/app/public/js 提供檔案。
+
+***
+
+* try file
+
+> 裡面就算是相對 web/root的目錄，還是要用 alias 名稱
+
+```
+  try_files $uri/ies3 $uri/ies3/ /ies3/index.php?$query_string;
+
+```
+
+
 
 ### ex
 ```
