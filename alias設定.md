@@ -9,6 +9,11 @@
 ```
 root /var/www/ies3/public;
 
+
+location / {
+    try_files $uri /index.php$is_args$args;
+}
+
 /index.php 將會對應到 /var/www/app/public/index.php 的實體位置
 
 ```
