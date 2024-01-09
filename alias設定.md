@@ -1,10 +1,13 @@
 # alias設定
 
-* **location** : 是實體資料夾目錄
+* **location** : 是 url
 
-* **alias** : 是網址
+* **alias** : 是實體檔案位置
 
 * **try_files** : "/" 開頭的，是實體資料夾目錄，"$uri" 是網址
+
+
+> 當使用者訪問 /app/js 時，伺服器會從 /var/www/app/public/js 提供檔案。
 
 ### ex
 ```
