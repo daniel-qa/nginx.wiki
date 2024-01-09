@@ -4,7 +4,15 @@
 
 * **alias** : 是實體檔案位置
 
-* **try_files** : "/" 開頭的，是實體資料夾目錄，"$uri" 是網址
+* **try_files** : "$uri" 是網址，/index.php 是 web root 的相對路徑
+
+```
+root /var/www/ies3/public;
+
+/index.php 將會對應到 /var/www/app/public/index.php 的實體位置
+
+```
+
 
 
 > 當使用者訪問 /app/js 時，伺服器會從 /var/www/app/public/js 提供檔案。
