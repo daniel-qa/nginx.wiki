@@ -52,3 +52,15 @@ location / {
 }
 ```
 
+
+* target_fastcgi_script_name 
+
+> target_fastcgi_script_name ,是相對 WEB ROORT 的檔案路徑，不是 url
+
+```
+ set $target_fastcgi_script_name $fastcgi_script_name;
+        if ($target_fastcgi_script_name ~ ^/ies3/(.*)$) {
+                set $target_fastcgi_script_name /$1;
+        }
+```
+
