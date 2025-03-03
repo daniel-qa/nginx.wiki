@@ -22,6 +22,12 @@
 ***
 
 ## 設定檔
+
+
+```
+/etc/nginx/sites-enabled
+```
+
 *  default.conf
 ```
 default.conf
